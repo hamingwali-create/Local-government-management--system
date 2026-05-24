@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Contact LAMS - Get in touch with your local administration office for support, inquiries, and service assistance.">
+  <title>Contact Us | LAMS</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- CSS File -->
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="LAMS Home">
+        <i class="fas fa-landmark"></i>
+        <span class="logo-text">LAMS</span>
+      </a>
+
+      <!-- Hamburger Menu Button -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- Navigation Menu -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="announce.html" class="nav-link">Announcements</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+          <li class="mobile-only">
+            <a href="login.html" class="btn btn-primary mobile-login-btn">Login</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Desktop Navigation Actions -->
+      <div class="nav-actions">
+        <button id="languageToggle" class="icon-btn" aria-label="Switch language" title="English/Swahili">
+          <i class="fas fa-language"></i>
+          <span class="lang-text">EN</span>
+        </button>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-primary desktop-login-btn">Login</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menu Overlay for Mobile -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main>
+    <!-- ==================== 1. HERO SECTION ==================== -->
+    <section class="contact-hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1 class="hero-title fade-in">Contact Us</h1>
+        <p class="hero-subtitle fade-in">We Are Here To Help You Anytime</p>
+        <p class="hero-description fade-in">Reach out to your local administration office for support, inquiries, or service assistance. Our team is dedicated to serving you.</p>
+      </div>
+    </section>
+
+    <!-- ==================== 2. CONTACT INFORMATION CARDS ==================== -->
+    <section class="contact-info section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Get In Touch</h2>
+          <p>Multiple ways to reach your local administration office</p>
+        </div>
+        <div class="info-cards-grid">
+          <div class="info-card scroll-reveal">
+            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+            <h3>Office Address</h3>
+            <p>123 Mtaa Street,<br>Local Government Building,<br>Dar es Salaam, Tanzania</p>
+          </div>
+          <div class="info-card scroll-reveal">
+            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+            <h3>Phone Number</h3>
+            <p>+255 123 456 789<br>+255 987 654 321</p>
+            <p class="info-note">Toll-free for citizens</p>
+          </div>
+          <div class="info-card scroll-reveal">
+            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+            <h3>Email Address</h3>
+            <p>info@lams.go.tz<br>support@lams.go.tz</p>
+            <p class="info-note">We respond within 24 hours</p>
+          </div>
+          <div class="info-card scroll-reveal">
+            <div class="info-icon"><i class="fas fa-clock"></i></div>
+            <h3>Working Hours</h3>
+            <p>Monday – Friday<br>8:00 AM – 5:00 PM</p>
+            <p class="info-note">Weekend: Emergency only</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. CONTACT FORM SECTION ==================== -->
+    <section class="contact-form-section section-padding bg-light">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Send Us a Message</h2>
+          <p>Fill out the form below and we will get back to you promptly</p>
+        </div>
+        <div class="form-container scroll-reveal">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-user"></i>
+                  <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                </div>
+                <span class="error-message" id="fullNameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                </div>
+                <span class="error-message" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <div class="input-wrapper">
+                  <i class="fas fa-phone"></i>
+                  <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                </div>
+                <span class="error-message" id="phoneError"></span>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject <span class="required">*</span></label>
+                <div class="input-wrapper">
+                  <i class="fas fa-tag"></i>
+                  <select id="subject" name="subject" required>
+                    <option value="">Select a subject</option>
+                    <option value="general">General Inquiry</option>
+                    <option value="document">Document Application</option>
+                    <option value="payment">Payment Issue</option>
+                    <option value="complaint">Complaint</option>
+                    <option value="suggestion">Suggestion</option>
+                    <option value="other">Other</option>
+                  </select>
+                </div>
+                <span class="error-message" id="subjectError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message <span class="required">*</span></label>
+              <div class="input-wrapper textarea-wrapper">
+                <i class="fas fa-comment"></i>
+                <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              </div>
+              <span class="error-message" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-submit">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+          <!-- Success Message -->
+          <div class="form-success" id="formSuccess">
+            <i class="fas fa-check-circle"></i>
+            <h3>Message Sent Successfully!</h3>
+            <p>Thank you for contacting us. We will get back to you within 24 hours.</p>
+            <button class="btn btn-primary" id="sendAnother">Send Another Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. MAP SECTION ==================== -->
+    <section class="map-section section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Our Location</h2>
+          <p>Visit our office at the Local Government Building</p>
+        </div>
+        <div class="map-container scroll-reveal">
+          <!-- Placeholder map with professional styling -->
+          <div class="map-placeholder">
+            <div class="map-overlay-content">
+              <i class="fas fa-map-pin"></i>
+              <h3>Local Administration Office</h3>
+              <p>123 Mtaa Street, Local Government Building</p>
+              <p>Dar es Salaam, Tanzania</p>
+              <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-primary">
+                <i class="fas fa-directions"></i> Get Directions
+              </a>
+            </div>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126838.7647756153!2d39.2083284!3d-6.792354!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4bae169bd6f1%3A0x4e3dfcf3a2c5c9e1!2sDar%20es%20Salaam%2C%20Tanzania!5e0!3m2!1sen!2sus!4v1680000000000"
+              width="100%"
+              height="450"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Local Administration Office Location">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. FAQ SECTION ==================== -->
+    <section class="faq section-padding bg-light">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Frequently Asked Questions</h2>
+          <p>Quick answers to common questions about contacting us</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>How can I contact local administration?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>You can contact us through multiple channels: visit our office at 123 Mtaa Street, call us at +255 123 456 789, email us at info@lams.go.tz, or use the contact form on this page. We are available during working hours and respond to all inquiries within 24 hours.</p>
+            </div>
+          </div>
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>What services can I request?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>You can request various services including citizen registration, document applications (certificates, permits, letters), payment processing, information about community programs, reporting issues, and general inquiries about local administration services.</p>
+            </div>
+          </div>
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>How long does response take?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>We strive to respond to all inquiries within 24 hours during working days. Emergency matters are addressed immediately. For complex issues requiring investigation, we will acknowledge your inquiry and provide a timeline for resolution.</p>
+            </div>
+          </div>
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I visit the office physically?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes, our office is open to the public Monday through Friday from 8:00 AM to 5:00 PM. You are welcome to visit for any inquiries or services. For complex matters, we recommend scheduling an appointment to ensure the appropriate officer is available to assist you.</p>
+            </div>
+          </div>
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>What documents are required for services?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Required documents vary by service. Generally, you will need your national identification document, proof of residence, and any relevant supporting documents specific to your request. For detailed requirements, please contact us or check the specific service page on the LAMS portal.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. SOCIAL MEDIA SECTION ==================== -->
+    <section class="social-media section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Connect With Us</h2>
+          <p>Follow our social media channels for the latest updates</p>
+        </div>
+        <div class="social-grid scroll-reveal">
+          <a href="#" class="social-card" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+            <span>Facebook</span>
+            <small>@LAMSofficial</small>
+          </a>
+          <a href="#" class="social-card" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+            <small>@lams_tz</small>
+          </a>
+          <a href="#" class="social-card" aria-label="Twitter">
+            <i class="fab fa-twitter"></i>
+            <span>X (Twitter)</span>
+            <small>@LAMS_Tanzania</small>
+          </a>
+          <a href="#" class="social-card" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+            <span>YouTube</span>
+            <small>LAMS Channel</small>
+          </a>
+          <a href="#" class="social-card" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+            <span>WhatsApp</span>
+            <small>+255 123 456 789</small>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. OFFICE SUPPORT HOURS SECTION ==================== -->
+    <section class="office-hours section-padding bg-light">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2><i class="fas fa-calendar-check"></i> Office Support Hours</h2>
+          <p>Know when to reach us for assistance</p>
+        </div>
+        <div class="hours-grid">
+          <div class="hour-card scroll-reveal">
+            <div class="hour-icon"><i class="fas fa-calendar-day"></i></div>
+            <div class="hour-details">
+              <h3>Monday – Friday</h3>
+              <p class="hour-time">08:00 AM – 04:00 PM</p>
+              <p class="hour-note">Full services available</p>
+            </div>
+          </div>
+          <div class="hour-card scroll-reveal">
+            <div class="hour-icon"><i class="fas fa-calendar-alt"></i></div>
+            <div class="hour-details">
+              <h3>Saturday</h3>
+              <p class="hour-time">09:00 AM – 01:00 PM</p>
+              <p class="hour-note">Limited services available</p>
+            </div>
+          </div>
+          <div class="hour-card scroll-reveal">
+            <div class="hour-icon"><i class="fas fa-calendar-times"></i></div>
+            <div class="hour-details">
+              <h3>Sunday</h3>
+              <p class="hour-time">Closed</p>
+              <p class="hour-note">Emergency hotline available</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. QUICK CONTACT CTA SECTION ==================== -->
+    <section class="cta section-padding">
+      <div class="container cta-content scroll-reveal">
+        <h2>Need Immediate Assistance?</h2>
+        <p>Contact us now and our team will respond to your inquiry as quickly as possible.</p>
+        <div class="cta-buttons">
+          <a href="tel:+255123456789" class="btn btn-primary btn-lg">
+            <i class="fas fa-phone-alt"></i> Call Now
+          </a>
+          <a href="mailto:info@lams.go.tz" class="btn btn-outline-dark btn-lg">
+            <i class="fas fa-envelope"></i> Email Us
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <i class="fas fa-landmark"></i>
+          <span>LAMS</span>
+        </div>
+        <p>Modernizing local administration for better community service delivery.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="announcement.html">Announcements</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i> 123 Mtaa Street, Dar es Salaam</li>
+          <li><i class="fas fa-phone-alt"></i> +255 123 456 789</li>
+          <li><i class="fas fa-envelope"></i> info@lams.go.tz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; <span id="year"></span> Local Administration Management System. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript File -->
+  <script src="js/contact.js"></script>
+</body>
+</html>

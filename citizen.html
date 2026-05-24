@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Citizen Portal | LAMS</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- Single CSS File -->
+  <link rel="stylesheet" href="css/citizen.css">
+</head>
+<body>
+  <!-- ==================== CITIZEN CONTAINER ==================== -->
+  <div class="citizen-container">
+    
+    <!-- ==================== SIDEBAR ==================== -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <i class="fas fa-landmark"></i>
+        <span>LAMS Portal</span>
+      </div>
+      <!-- Citizen Profile Summary in Sidebar -->
+      <div class="sidebar-profile">
+        <div class="sidebar-avatar">
+          <i class="fas fa-user-circle"></i>
+        </div>
+        <div class="sidebar-profile-info">
+          <strong id="sidebarCitizenName">Maria Joseph</strong>
+          <small>Citizen</small>
+          <span class="status-indicator online"><i class="fas fa-circle"></i> Active</span>
+        </div>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#" class="sidebar-link active" data-page="dashboard">
+          <i class="fas fa-th-large"></i> <span>Dashboard</span>
+        </a>
+        <a href="#" class="sidebar-link" data-page="applications">
+          <i class="fas fa-file-alt"></i> <span>My Applications</span>
+          <span class="sidebar-badge">3</span>
+        </a>
+        <a href="#" class="sidebar-link" data-page="payments">
+          <i class="fas fa-money-bill-wave"></i> <span>Payments</span>
+        </a>
+        <a href="#" class="sidebar-link" data-page="messages">
+          <i class="fas fa-comments"></i> <span>Messages</span>
+          <span class="sidebar-badge">2</span>
+        </a>
+        <a href="#" class="sidebar-link" data-page="announcements">
+          <i class="fas fa-bullhorn"></i> <span>Announcements</span>
+        </a>
+        <a href="#" class="sidebar-link" data-page="documents">
+          <i class="fas fa-folder-open"></i> <span>My Documents</span>
+        </a>
+        <a href="#" class="sidebar-link" data-page="profile">
+          <i class="fas fa-user-circle"></i> <span>Profile</span>
+        </a>
+        <a href="#" class="sidebar-link" data-page="help">
+          <i class="fas fa-question-circle"></i> <span>Help & Support</span>
+        </a>
+        <a href="index.html" class="sidebar-link logout-link">
+          <i class="fas fa-sign-out-alt"></i> <span>Logout</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- ==================== MAIN CONTENT AREA ==================== -->
+    <div class="main-content">
+      
+      <!-- ==================== TOP NAVBAR ==================== -->
+      <header class="top-navbar">
+        <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+          <i class="fas fa-bars"></i>
+        </button>
+        <div class="search-bar">
+          <i class="fas fa-search"></i>
+          <input type="text" placeholder="Search services..." id="citizenSearch">
+        </div>
+        <div class="top-nav-actions">
+          <button id="languageToggle" class="icon-btn" title="Switch Language">
+            <i class="fas fa-language"></i>
+            <span class="lang-text">EN</span>
+          </button>
+          <button id="themeToggle" class="icon-btn" title="Toggle Theme">
+            <i class="fas fa-moon"></i>
+          </button>
+          <button class="icon-btn notification-btn" id="notificationBtn" title="Notifications">
+            <i class="fas fa-bell"></i>
+            <span class="badge" id="notifBadge">5</span>
+          </button>
+          <div class="user-profile-dropdown">
+            <button class="user-profile-btn" id="userDropdownBtn">
+              <i class="fas fa-user-circle"></i>
+              <span>Maria</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="profile-dropdown-menu" id="userDropdownMenu">
+              <a href="#" data-page="profile"><i class="fas fa-user"></i> My Profile</a>
+              <a href="#" data-page="help"><i class="fas fa-question-circle"></i> Help</a>
+              <a href="index.html"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- ==================== NOTIFICATION DROPDOWN ==================== -->
+      <div class="notification-dropdown" id="notificationDropdown">
+        <div class="notif-header">
+          <h3>Notifications</h3>
+          <button class="mark-all-read" id="markAllRead">Mark all read</button>
+        </div>
+        <div class="notif-list">
+          <div class="notif-item unread">
+            <i class="fas fa-check-circle" style="color:#00b894;"></i>
+            <div>
+              <p>Your Residence Letter has been approved!</p>
+              <small>2 hours ago</small>
+            </div>
+          </div>
+          <div class="notif-item unread">
+            <i class="fas fa-credit-card" style="color:#0066cc;"></i>
+            <div>
+              <p>Payment of TZS 15,000 confirmed.</p>
+              <small>5 hours ago</small>
+            </div>
+          </div>
+          <div class="notif-item unread">
+            <i class="fas fa-envelope" style="color:#f59e0b;"></i>
+            <div>
+              <p>New message from Local Administrator.</p>
+              <small>1 day ago</small>
+            </div>
+          </div>
+          <div class="notif-item unread">
+            <i class="fas fa-bullhorn" style="color:#8b5cf6;"></i>
+            <div>
+              <p>Community meeting scheduled for June 25.</p>
+              <small>2 days ago</small>
+            </div>
+          </div>
+          <div class="notif-item unread">
+            <i class="fas fa-calendar-check" style="color:#00b894;"></i>
+            <div>
+              <p>Your application #APP-002 is being processed.</p>
+              <small>3 days ago</small>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ==================== PAGE CONTENT CONTAINER ==================== -->
+      <div class="page-content-wrapper">
+        
+        <!-- ========== DASHBOARD PAGE ========== -->
+        <section class="page-content active" id="page-dashboard">
+          <!-- Welcome Card -->
+          <div class="welcome-card">
+            <div class="welcome-left">
+              <div class="welcome-avatar"><i class="fas fa-user-circle"></i></div>
+              <div>
+                <h1>Welcome back, <span id="dashboardCitizenName">Maria Joseph</span>!</h1>
+                <p>Access your services, applications, payments, and community updates in one place.</p>
+                <span class="status-badge status-active">Account Active</span>
+              </div>
+            </div>
+            <div class="welcome-right">
+              <div class="quick-stat">
+                <span class="quick-stat-number">3</span>
+                <span class="quick-stat-label">Pending</span>
+              </div>
+              <div class="quick-stat">
+                <span class="quick-stat-number">12</span>
+                <span class="quick-stat-label">Completed</span>
+              </div>
+              <div class="quick-stat">
+                <span class="quick-stat-number">2</span>
+                <span class="quick-stat-label">Messages</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Stats Cards -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-file-alt"></i></div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="15">0</span>
+                <span class="stat-label">Total Applications</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" style="color:#f59e0b;"><i class="fas fa-clock"></i></div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="3">0</span>
+                <span class="stat-label">Pending</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" style="color:#00b894;"><i class="fas fa-check-circle"></i></div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="12">0</span>
+                <span class="stat-label">Approved</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon"><i class="fas fa-money-bill-wave"></i></div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="8">0</span>
+                <span class="stat-label">Payments Made</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" style="color:#f59e0b;"><i class="fas fa-envelope"></i></div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="2">0</span>
+                <span class="stat-label">Unread Messages</span>
+              </div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-icon" style="color:#8b5cf6;"><i class="fas fa-bell"></i></div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="5">0</span>
+                <span class="stat-label">Notifications</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Actions -->
+          <h2 class="section-subtitle">Quick Actions</h2>
+          <div class="quick-actions-grid">
+            <button class="quick-action-card" data-page="applications">
+              <i class="fas fa-plus-circle"></i>
+              <span>New Application</span>
+              <small>Apply for documents</small>
+            </button>
+            <button class="quick-action-card" data-page="payments">
+              <i class="fas fa-credit-card"></i>
+              <span>Make Payment</span>
+              <small>Pay service fees</small>
+            </button>
+            <button class="quick-action-card" data-page="messages">
+              <i class="fas fa-comment-dots"></i>
+              <span>Messages</span>
+              <small>Chat with admin</small>
+            </button>
+            <button class="quick-action-card" data-page="announcements">
+              <i class="fas fa-bullhorn"></i>
+              <span>Announcements</span>
+              <small>Community updates</small>
+            </button>
+            <button class="quick-action-card" data-page="documents">
+              <i class="fas fa-download"></i>
+              <span>My Documents</span>
+              <small>Download files</small>
+            </button>
+            <button class="quick-action-card" data-page="profile">
+              <i class="fas fa-user-edit"></i>
+              <span>Update Profile</span>
+              <small>Edit information</small>
+            </button>
+          </div>
+
+          <!-- Recent Activity -->
+          <h2 class="section-subtitle">Recent Activity</h2>
+          <div class="card">
+            <div class="activity-list">
+              <div class="activity-item">
+                <i class="fas fa-check-circle" style="color:#00b894;"></i>
+                <div><p>Residence Letter application approved</p><small>2 hours ago</small></div>
+              </div>
+              <div class="activity-item">
+                <i class="fas fa-credit-card" style="color:#0066cc;"></i>
+                <div><p>Payment of TZS 15,000 made successfully</p><small>5 hours ago</small></div>
+              </div>
+              <div class="activity-item">
+                <i class="fas fa-file-alt" style="color:#f59e0b;"></i>
+                <div><p>Business Permit Support Letter submitted</p><small>1 day ago</small></div>
+              </div>
+              <div class="activity-item">
+                <i class="fas fa-envelope" style="color:#8b5cf6;"></i>
+                <div><p>Message received from Local Administrator</p><small>1 day ago</small></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== APPLICATIONS PAGE ========== -->
+        <section class="page-content" id="page-applications">
+          <div class="page-header">
+            <h1 class="page-title">My Applications</h1>
+            <button class="btn btn-primary" id="newApplicationBtn"><i class="fas fa-plus"></i> New Application</button>
+          </div>
+          <div class="filter-row">
+            <select id="appStatusFilter">
+              <option value="all">All Applications</option>
+              <option value="Pending">Pending</option>
+              <option value="Approved">Approved</option>
+              <option value="Rejected">Rejected</option>
+            </select>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr><th>App ID</th><th>Document Type</th><th>Date</th><th>Status</th><th>Actions</th></tr>
+              </thead>
+              <tbody id="appTableBody">
+                <tr>
+                  <td>#APP-001</td><td>Residence Confirmation Letter</td><td>2026-06-10</td>
+                  <td><span class="status-badge status-approved">Approved</span></td>
+                  <td><button class="btn-sm btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>#APP-002</td><td>Identity Confirmation Letter</td><td>2026-06-15</td>
+                  <td><span class="status-badge status-pending">Pending</span></td>
+                  <td><button class="btn-sm btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>#APP-003</td><td>Business Permit Support Letter</td><td>2026-06-18</td>
+                  <td><span class="status-badge status-pending">Pending</span></td>
+                  <td><button class="btn-sm btn-view">View</button></td>
+                </tr>
+                <tr>
+                  <td>#APP-004</td><td>Recommendation Letter</td><td>2026-05-20</td>
+                  <td><span class="status-badge status-approved">Approved</span></td>
+                  <td><button class="btn-sm btn-view">View</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ========== PAYMENTS PAGE ========== -->
+        <section class="page-content" id="page-payments">
+          <h1 class="page-title">My Payments</h1>
+          <!-- Balance Card -->
+          <div class="balance-alert-card">
+            <div>
+              <h3><i class="fas fa-exclamation-circle"></i> Outstanding Balance</h3>
+              <p class="balance-amount">TZS 25,000</p>
+              <p class="balance-note">Payment due for pending application processing</p>
+            </div>
+            <button class="btn btn-primary">Pay Now</button>
+          </div>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr><th>Payment ID</th><th>Description</th><th>Amount</th><th>Date</th><th>Status</th><th>Receipt</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>#PAY-001</td><td>Document Processing Fee</td><td>TZS 15,000</td><td>2026-06-10</td><td><span class="status-badge status-paid">Paid</span></td><td><button class="btn-sm btn-download"><i class="fas fa-download"></i></button></td></tr>
+                <tr><td>#PAY-002</td><td>Business Permit Fee</td><td>TZS 25,000</td><td>2026-05-15</td><td><span class="status-badge status-paid">Paid</span></td><td><button class="btn-sm btn-download"><i class="fas fa-download"></i></button></td></tr>
+                <tr><td>#PAY-003</td><td>Certificate Issuance Fee</td><td>TZS 10,000</td><td>2026-06-20</td><td><span class="status-badge status-pending">Pending</span></td><td><button class="btn-sm" disabled>-</button></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ========== MESSAGES PAGE ========== -->
+        <section class="page-content" id="page-messages">
+          <h1 class="page-title">Messages</h1>
+          <div class="chat-layout">
+            <div class="inbox">
+              <div class="inbox-item active" data-chat="admin">
+                <i class="fas fa-user-tie"></i>
+                <div><strong>Local Administrator</strong><small>Your application has been...</small></div>
+                <span class="unread-count">2</span>
+              </div>
+              <div class="inbox-item" data-chat="support">
+                <i class="fas fa-headset"></i>
+                <div><strong>Support Team</strong><small>How can we help you?</small></div>
+              </div>
+            </div>
+            <div class="chat-window">
+              <div class="chat-header">
+                <i class="fas fa-user-tie"></i>
+                <div>
+                  <span id="citizenChatContactName">Local Administrator</span>
+                  <small class="online-status"><i class="fas fa-circle"></i> Online</small>
+                </div>
+              </div>
+              <div class="chat-body" id="citizenChatBody">
+                <div class="msg received"><div class="bubble">Hello Maria! How can I help you today?</div><small>10:30 AM</small></div>
+                <div class="msg sent"><div class="bubble">I wanted to check the status of my residence letter application.</div><small>10:32 AM</small></div>
+                <div class="msg received"><div class="bubble">Your application has been approved! You can download the document from your portal.</div><small>10:35 AM</small></div>
+                <div class="msg sent"><div class="bubble">Thank you so much for the quick update!</div><small>10:36 AM</small></div>
+              </div>
+              <div class="chat-footer">
+                <input type="text" id="citizenChatInput" placeholder="Type your message...">
+                <button id="citizenSendBtn"><i class="fas fa-paper-plane"></i></button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== ANNOUNCEMENTS PAGE ========== -->
+        <section class="page-content" id="page-announcements">
+          <h1 class="page-title">Community Announcements</h1>
+          <div class="filter-row">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="notice">Notices</button>
+            <button class="filter-btn" data-filter="event">Events</button>
+            <button class="filter-btn" data-filter="alert">Alerts</button>
+          </div>
+          <div class="announcements-grid" id="citizenAnnouncementGrid">
+            <div class="announcement-card" data-category="event">
+              <span class="cat-badge cat-meeting">Event</span>
+              <h3>Community Meeting</h3>
+              <p class="announcement-date"><i class="far fa-calendar-alt"></i> June 25, 2026</p>
+              <p>Quarterly town hall meeting at the Community Hall. All residents are invited.</p>
+              <a href="#" class="read-more-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="announcement-card" data-category="notice">
+              <span class="cat-badge cat-notice">Notice</span>
+              <h3>New Business Guidelines</h3>
+              <p class="announcement-date"><i class="far fa-calendar-alt"></i> June 18, 2026</p>
+              <p>Updated business permit application guidelines effective next month.</p>
+              <a href="#" class="read-more-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="announcement-card" data-category="alert">
+              <span class="cat-badge cat-emergency">Alert</span>
+              <h3>Weather Warning</h3>
+              <p class="announcement-date"><i class="far fa-calendar-alt"></i> June 14, 2026</p>
+              <p>Heavy rainfall expected from June 20-22. Take necessary precautions.</p>
+              <a href="#" class="read-more-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="announcement-card" data-category="event">
+              <span class="cat-badge cat-health">Health</span>
+              <h3>Free Health Screening</h3>
+              <p class="announcement-date"><i class="far fa-calendar-alt"></i> June 12, 2026</p>
+              <p>Free health screening at Central Health Center this Saturday.</p>
+              <a href="#" class="read-more-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="announcement-card" data-category="notice">
+              <span class="cat-badge cat-development">Development</span>
+              <h3>New Library Construction</h3>
+              <p class="announcement-date"><i class="far fa-calendar-alt"></i> June 8, 2026</p>
+              <p>Construction of new public library begins. Expected completion Dec 2026.</p>
+              <a href="#" class="read-more-link">Read More <i class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== MY DOCUMENTS PAGE ========== -->
+        <section class="page-content" id="page-documents">
+          <h1 class="page-title">My Documents</h1>
+          <p class="page-description">Download your approved and issued documents</p>
+          <div class="table-container">
+            <table>
+              <thead>
+                <tr><th>Document</th><th>Type</th><th>Issue Date</th><th>Status</th><th>Download</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Residence Confirmation Letter</td><td>Official Letter</td><td>2026-06-10</td>
+                  <td><span class="status-badge status-approved">Ready</span></td>
+                  <td><button class="btn-sm btn-download"><i class="fas fa-download"></i> Download</button></td>
+                </tr>
+                <tr>
+                  <td>Recommendation Letter</td><td>Official Letter</td><td>2026-05-20</td>
+                  <td><span class="status-badge status-approved">Ready</span></td>
+                  <td><button class="btn-sm btn-download"><i class="fas fa-download"></i> Download</button></td>
+                </tr>
+                <tr>
+                  <td>Identity Confirmation</td><td>Certificate</td><td>-</td>
+                  <td><span class="status-badge status-pending">Processing</span></td>
+                  <td><button class="btn-sm" disabled>Pending</button></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- ========== PROFILE PAGE ========== -->
+        <section class="page-content" id="page-profile">
+          <h1 class="page-title">My Profile</h1>
+          <div class="profile-full-card">
+            <div class="profile-avatar-section">
+              <i class="fas fa-user-circle"></i>
+              <h2>Maria Joseph</h2>
+              <p>Citizen</p>
+              <span class="status-badge status-active">Account Active</span>
+            </div>
+            <div class="profile-info-grid">
+              <div class="profile-info-item"><strong>Full Name:</strong> Maria Joseph</div>
+              <div class="profile-info-item"><strong>Email:</strong> maria.joseph@email.com</div>
+              <div class="profile-info-item"><strong>Phone:</strong> +255 765 432 109</div>
+              <div class="profile-info-item"><strong>Address:</strong> 45 Mtaa Street, Dar es Salaam</div>
+              <div class="profile-info-item"><strong>National ID:</strong> TZ-1990-12345678</div>
+              <div class="profile-info-item"><strong>Registered Since:</strong> January 15, 2025</div>
+            </div>
+            <div class="profile-actions">
+              <button class="btn btn-primary"><i class="fas fa-edit"></i> Edit Profile</button>
+              <button class="btn btn-outline"><i class="fas fa-lock"></i> Change Password</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ========== HELP & SUPPORT PAGE ========== -->
+        <section class="page-content" id="page-help">
+          <h1 class="page-title">Help & Support</h1>
+          <div class="help-grid">
+            <div class="help-card">
+              <i class="fas fa-headset"></i>
+              <h3>Contact Admin</h3>
+              <p>Reach out to the local administrator for assistance.</p>
+              <button class="btn btn-primary" onclick="alert('Opening contact form...')">Contact Now</button>
+            </div>
+            <div class="help-card">
+              <i class="fas fa-question-circle"></i>
+              <h3>FAQ</h3>
+              <p>Find answers to commonly asked questions.</p>
+              <button class="btn btn-outline" onclick="alert('Opening FAQ section...')">View FAQ</button>
+            </div>
+            <div class="help-card">
+              <i class="fas fa-bug"></i>
+              <h3>Report Issue</h3>
+              <p>Report a technical problem with the system.</p>
+              <button class="btn btn-outline" onclick="alert('Opening issue report form...')">Report</button>
+            </div>
+            <div class="help-card">
+              <i class="fas fa-book"></i>
+              <h3>System Guide</h3>
+              <p>Learn how to use all features of the citizen portal.</p>
+              <button class="btn btn-outline" onclick="alert('Opening system guide...')">View Guide</button>
+            </div>
+          </div>
+        </section>
+
+      </div><!-- /page-content-wrapper -->
+    </div><!-- /main-content -->
+  </div><!-- /citizen-container -->
+
+  <!-- ==================== MODALS ==================== -->
+  
+  <!-- New Application Modal -->
+  <div class="modal-overlay" id="appModalOverlay"></div>
+  <div class="modal" id="appModal">
+    <div class="modal-content">
+      <button class="modal-close modal-close-btn">&times;</button>
+      <h2>New Document Application</h2>
+      <form id="applicationForm">
+        <div class="form-group">
+          <label>Document Type *</label>
+          <select required>
+            <option value="">Select document type</option>
+            <option>Residence Confirmation Letter</option>
+            <option>Identity Confirmation Letter</option>
+            <option>Business Permit Support Letter</option>
+            <option>Recommendation Letter</option>
+            <option>Custom Request</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Reason for Application</label>
+          <textarea rows="3" placeholder="Briefly describe why you need this document..."></textarea>
+        </div>
+        <div class="form-group">
+          <label>Additional Notes</label>
+          <textarea rows="2" placeholder="Any additional information..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Submit Application</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button id="backToTop" class="back-to-top" title="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <!-- Single JS File -->
+  <script src="js/citizen.js"></script>
+</body>
+</html>

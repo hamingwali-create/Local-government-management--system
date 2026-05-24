@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="LAMS Announcements - Stay updated with the latest community news, public notices, and events from your local administration.">
+  <title>Announcements | LAMS</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- CSS File -->
+  <link rel="stylesheet" href="css/announce.css">
+</head>
+<body>
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="LAMS Home">
+        <i class="fas fa-landmark"></i>
+        <span class="logo-text">LAMS</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="announce.html" class="nav-link active">Announcements</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+          <li class="mobile-only">
+            <a href="login.html" class="btn btn-primary mobile-login-btn">Login</a>
+          </li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="languageToggle" class="icon-btn" aria-label="Switch language" title="English/Swahili">
+          <i class="fas fa-language"></i>
+          <span class="lang-text">EN</span>
+        </button>
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle dark/light mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="login.html" class="btn btn-primary desktop-login-btn">Login</a>
+      </div>
+    </div>
+  </header>
+  <div class="menu-overlay" id="menuOverlay"></div>
+
+  <main>
+    <!-- ==================== 1. HERO BANNER SECTION ==================== -->
+    <section class="announcement-hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content container">
+        <h1 class="hero-title fade-in">Community Announcements</h1>
+        <p class="hero-subtitle fade-in">Stay Updated with the Latest Information and Public Notices from Your Local Administration</p>
+        <p class="hero-description fade-in">Inform citizens about important updates, meetings, development projects, public notices, and community events.</p>
+      </div>
+    </section>
+
+    <!-- ==================== 2. ANNOUNCEMENT STATISTICS SECTION ==================== -->
+    <section class="announcement-stats section-padding">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-card scroll-reveal">
+            <i class="fas fa-bullhorn"></i>
+            <span class="stat-number" data-target="245">0</span>
+            <span class="stat-label">Total Announcements</span>
+          </div>
+          <div class="stat-card scroll-reveal">
+            <i class="fas fa-calendar-check"></i>
+            <span class="stat-number" data-target="18">0</span>
+            <span class="stat-label">Upcoming Events</span>
+          </div>
+          <div class="stat-card scroll-reveal">
+            <i class="fas fa-users"></i>
+            <span class="stat-number" data-target="32">0</span>
+            <span class="stat-label">Community Meetings</span>
+          </div>
+          <div class="stat-card scroll-reveal">
+            <i class="fas fa-exclamation-circle"></i>
+            <span class="stat-number" data-target="12">0</span>
+            <span class="stat-label">Active Notices</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SEARCH AND FILTER SECTION ==================== -->
+    <section class="search-filter section-padding bg-light">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Find Announcements</h2>
+          <p>Search and filter to find the information you need</p>
+        </div>
+        <div class="search-container scroll-reveal">
+          <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="text" id="searchInput" placeholder="Search by title, keyword, or category..." aria-label="Search announcements">
+          </div>
+          <div class="filter-controls">
+            <select id="categoryFilter" aria-label="Filter by category">
+              <option value="all">All Announcements</option>
+              <option value="public-notice">Public Notices</option>
+              <option value="community-meeting">Community Meetings</option>
+              <option value="development">Development Projects</option>
+              <option value="health">Health Announcements</option>
+              <option value="education">Education Announcements</option>
+              <option value="emergency">Emergency Alerts</option>
+              <option value="government">Government Notices</option>
+            </select>
+            <select id="sortFilter" aria-label="Sort announcements">
+              <option value="latest">Latest First</option>
+              <option value="oldest">Oldest First</option>
+              <option value="important">Most Important</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. FEATURED ANNOUNCEMENT SECTION ==================== -->
+    <section class="featured-announcement section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Featured Announcement</h2>
+          <p>Highlighted important update from the administration</p>
+        </div>
+        <div class="featured-card scroll-reveal">
+          <div class="featured-badge"><i class="fas fa-star"></i> Featured</div>
+          <div class="featured-content">
+            <div class="featured-image">
+              <img src="https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Community development meeting">
+            </div>
+            <div class="featured-text">
+              <span class="announcement-category category-meeting">Community Meeting</span>
+              <h3>Quarterly Community Development Forum</h3>
+              <p class="announcement-date"><i class="far fa-calendar-alt"></i> June 25, 2026</p>
+              <p class="announcement-summary">Join us for the quarterly community development forum where we will discuss upcoming infrastructure projects, budget allocations, and community improvement initiatives. All residents are encouraged to attend and share their valuable input.</p>
+              <div class="featured-actions">
+                <button class="btn btn-primary read-more-btn" data-id="featured">Read More</button>
+                <button class="btn btn-outline-dark share-btn"><i class="fas fa-share-alt"></i> Share</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. LATEST ANNOUNCEMENTS GRID ==================== -->
+    <section class="latest-announcements section-padding bg-light" id="announcements-grid">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Latest Announcements</h2>
+          <p>Browse all recent updates and public notices</p>
+        </div>
+        <div class="announcement-grid" id="announcementGrid">
+          <!-- Announcement cards will be populated by JavaScript -->
+        </div>
+        <div class="no-results" id="noResults" style="display: none;">
+          <i class="fas fa-search"></i>
+          <h3>No announcements found</h3>
+          <p>Try adjusting your search or filter criteria</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. UPCOMING COMMUNITY EVENTS ==================== -->
+    <section class="upcoming-events section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Upcoming Community Events</h2>
+          <p>Mark your calendar for these important community gatherings</p>
+        </div>
+        <div class="events-grid">
+          <div class="event-card scroll-reveal">
+            <div class="event-icon"><i class="fas fa-users"></i></div>
+            <h3>Community Meeting</h3>
+            <p><i class="far fa-calendar-alt"></i> July 5, 2026</p>
+            <p><i class="far fa-clock"></i> 10:00 AM - 12:00 PM</p>
+            <p><i class="fas fa-map-marker-alt"></i> Community Hall, Main Street</p>
+            <p class="event-desc">Monthly town hall meeting to discuss local development plans and address citizen concerns.</p>
+          </div>
+          <div class="event-card scroll-reveal">
+            <div class="event-icon"><i class="fas fa-heartbeat"></i></div>
+            <h3>Health Awareness Campaign</h3>
+            <p><i class="far fa-calendar-alt"></i> July 12, 2026</p>
+            <p><i class="far fa-clock"></i> 9:00 AM - 3:00 PM</p>
+            <p><i class="fas fa-map-marker-alt"></i> Central Health Center</p>
+            <p class="event-desc">Free health screening and awareness program for all community members.</p>
+          </div>
+          <div class="event-card scroll-reveal">
+            <div class="event-icon"><i class="fas fa-tree"></i></div>
+            <h3>Environmental Cleanup</h3>
+            <p><i class="far fa-calendar-alt"></i> July 20, 2026</p>
+            <p><i class="far fa-clock"></i> 8:00 AM - 1:00 PM</p>
+            <p><i class="fas fa-map-marker-alt"></i> Riverside Park Area</p>
+            <p class="event-desc">Community-driven environmental cleanup initiative to keep our neighborhoods clean and green.</p>
+          </div>
+          <div class="event-card scroll-reveal">
+            <div class="event-icon"><i class="fas fa-hard-hat"></i></div>
+            <h3>Development Project Launch</h3>
+            <p><i class="far fa-calendar-alt"></i> July 28, 2026</p>
+            <p><i class="far fa-clock"></i> 11:00 AM - 1:00 PM</p>
+            <p><i class="fas fa-map-marker-alt"></i> New Market Square</p>
+            <p class="event-desc">Official launch of the new community market development project. All are welcome.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. EMERGENCY ALERTS SECTION ==================== -->
+    <section class="emergency-alerts section-padding bg-light">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2><i class="fas fa-exclamation-triangle"></i> Emergency Alerts</h2>
+          <p>Important alerts and urgent notifications for the community</p>
+        </div>
+        <div class="alerts-grid">
+          <div class="alert-card alert-warning scroll-reveal">
+            <i class="fas fa-cloud-rain"></i>
+            <div>
+              <h3>Weather Warning</h3>
+              <p>Heavy rainfall expected from June 20-22. Residents in low-lying areas should take necessary precautions.</p>
+              <span class="alert-date">June 18, 2026</span>
+            </div>
+          </div>
+          <div class="alert-card alert-danger scroll-reveal">
+            <i class="fas fa-virus"></i>
+            <div>
+              <h3>Public Health Alert</h3>
+              <p>Free vaccination drive at all local health centers this week. Protect yourself and your family.</p>
+              <span class="alert-date">June 15, 2026</span>
+            </div>
+          </div>
+          <div class="alert-card alert-info scroll-reveal">
+            <i class="fas fa-road"></i>
+            <div>
+              <h3>Road Closure Notice</h3>
+              <p>Main Street will be closed for repairs from June 25-30. Please use alternative routes.</p>
+              <span class="alert-date">June 14, 2026</span>
+            </div>
+          </div>
+          <div class="alert-card alert-warning scroll-reveal">
+            <i class="fas fa-water"></i>
+            <div>
+              <h3>Water Service Interruption</h3>
+              <p>Scheduled maintenance on June 22. Water supply will be interrupted from 8 AM to 6 PM.</p>
+              <span class="alert-date">June 16, 2026</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 9. SUBSCRIBE FOR UPDATES SECTION ==================== -->
+    <section class="subscribe section-padding">
+      <div class="container subscribe-content scroll-reveal">
+        <div class="subscribe-text">
+          <h2><i class="fas fa-paper-plane"></i> Subscribe for Updates</h2>
+          <p>Get the latest announcements and community news delivered directly to your inbox.</p>
+        </div>
+        <form class="subscribe-form" id="subscribeForm">
+          <div class="subscribe-input">
+            <i class="fas fa-envelope"></i>
+            <input type="email" id="subscribeEmail" placeholder="Enter your email address" required aria-label="Email address for subscription">
+          </div>
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+        <div class="subscribe-success" id="subscribeSuccess">
+          <i class="fas fa-check-circle"></i>
+          <span>Successfully subscribed! Thank you for staying connected.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 10. COMMUNITY INFORMATION BOARD ==================== -->
+    <section class="info-board section-padding bg-light">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Community Information Board</h2>
+          <p>Important resources and information for all residents</p>
+        </div>
+        <div class="info-grid">
+          <div class="info-card scroll-reveal">
+            <i class="fas fa-concierge-bell"></i>
+            <h3>Public Services</h3>
+            <p>Access information about available public services including waste management, water supply, and public transport.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="info-card scroll-reveal">
+            <i class="fas fa-calendar-week"></i>
+            <h3>Upcoming Activities</h3>
+            <p>View the full calendar of community activities, meetings, and events planned for the coming months.</p>
+            <a href="#" class="btn-link">View Calendar <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="info-card scroll-reveal">
+            <i class="fas fa-landmark"></i>
+            <h3>Government Programs</h3>
+            <p>Learn about ongoing government programs, initiatives, and how you can participate and benefit.</p>
+            <a href="#" class="btn-link">Explore Programs <i class="fas fa-arrow-right"></i></a>
+          </div>
+          <div class="info-card scroll-reveal">
+            <i class="fas fa-bell"></i>
+            <h3>Citizen Reminders</h3>
+            <p>Important reminders about tax deadlines, document renewals, and other citizen responsibilities.</p>
+            <a href="#" class="btn-link">View Reminders <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 11. FAQ SECTION ==================== -->
+    <section class="faq section-padding">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2>Frequently Asked Questions</h2>
+          <p>Common questions about announcements and communication</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>How can I receive announcements?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>You can receive announcements by subscribing to our email newsletter, checking the LAMS portal regularly, or following our social media channels. All important announcements are also displayed on public notice boards at the local administration office.</p>
+            </div>
+          </div>
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>How often are announcements updated?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Announcements are updated daily. Emergency alerts are posted immediately, while regular announcements are published as needed. We ensure all information is current and relevant to the community.</p>
+            </div>
+          </div>
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>Can I share announcements with others?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Yes! Each announcement has a share button that allows you to share via social media, email, or messaging apps. We encourage citizens to spread important information within the community.</p>
+            </div>
+          </div>
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>How can I contact the administration?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>You can contact the administration through the Contact page on the LAMS portal, by phone at +255 123 456 789, via email at info@lams.go.tz, or by visiting the local administration office during working hours.</p>
+            </div>
+          </div>
+          <div class="faq-item scroll-reveal">
+            <button class="faq-question" aria-expanded="false">
+              <span>How can I report an issue?</span>
+              <i class="fas fa-plus"></i>
+            </button>
+            <div class="faq-answer">
+              <p>Issues can be reported through the LAMS portal's messaging feature, by contacting the administration office directly, or by using the citizen feedback form available on the Contact page. All reports are tracked and addressed promptly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 12. CALL TO ACTION SECTION ==================== -->
+    <section class="cta section-padding">
+      <div class="container cta-content scroll-reveal">
+        <h2>Stay Connected With Your Community</h2>
+        <p>Access all services, announcements, and stay informed about everything happening in your local area.</p>
+        <div class="cta-buttons">
+          <a href="#" class="btn btn-primary btn-lg">Login</a>
+          <a href="index.html#contact" class="btn btn-outline-dark btn-lg">Contact Administration</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== ANNOUNCEMENT DETAILS MODAL ==================== -->
+  <div class="modal-overlay" id="modalOverlay"></div>
+  <div class="modal" id="announcementModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <div class="modal-image">
+        <img id="modalImage" src="" alt="Announcement image">
+      </div>
+      <div class="modal-body">
+        <span class="announcement-category" id="modalCategory"></span>
+        <h2 id="modalTitle"></h2>
+        <p class="announcement-date" id="modalDate"></p>
+        <div class="modal-full-content" id="modalContent"></div>
+        <div class="modal-share">
+          <span>Share:</span>
+          <a href="#" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Share on Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="#" aria-label="Share via Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <i class="fas fa-landmark"></i>
+          <span>LAMS</span>
+        </div>
+        <p>Modernizing local administration for better community service delivery.</p>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="announcement.html">Announcements</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul class="contact-info">
+          <li><i class="fas fa-map-marker-alt"></i> 123 Mtaa Street, Dar es Salaam</li>
+          <li><i class="fas fa-phone-alt"></i> +255 123 456 789</li>
+          <li><i class="fas fa-envelope"></i> info@lams.go.tz</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <p>&copy; <span id="year"></span> Local Administration Management System. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- JavaScript File -->
+  <script src="js/announce.js"></script>
+</body>
+</html>
